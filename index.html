@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NGO Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    function showJoinForm() {
+      document.getElementById("joinFormContainer").style.display = "flex";
+    }
+
+    function closeJoinForm() {
+      document.getElementById("joinFormContainer").style.display = "none";
+    }
+
+    function toggleMenu() {
+      document.querySelector("header nav").classList.toggle("active");
+    }
+  </script>
+</head>
+
+<body>
+
+  <div class="banner" id="homesection">
+    <header>
+      <div class="container">
+        <div class="logo">
+          <a href="#homesection">
+            <img src="logo.jpg" alt="NGO Logo" />
+          </a>
+        </div>
+
+        <!-- Hamburger Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <nav>
+          <ul>
+            <li><a href="#homesection">Home</a></li>
+            <li><a href="#Aboutus">About Us</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="banner-content">
+      <h1>
+        Together We Can <br />
+        <span class="highlight">Save Lives & Communities</span>
+      </h1>
+      <p>
+        Join hands with us to make a real impact—through volunteering, mentoring, and spreading kindness.
+      </p>
+      <button onclick="showJoinForm()" class="cta-btn">Get Involved Today</button>
+    </div>
+  </div>
+
+  <section class="info-section">
+    <div class="container info-container" id="Aboutus">
+      <div class="about-text">
+        <h2 class="sectiontitle">About <span>Us</span></h2>
+        <p>We are a non-profit organization committed to empowering communities through education, health, and social development. With the support of our volunteers, we aim to bring hope, support, and positive change to those in need.</p>
+      </div>
+      
+      <div class="info-cards">
+        <div class="card">
+          <h3>Give Donation</h3>
+          <p>Your donation can change lives. It helps provide food, education, healthcare, and hope. Support our mission—every rupee counts!</p>
+          <button onclick="openForm('donationForm')" class="cta-btn">Donation</button>
+        </div>
+
+        <div class="card">
+          <h3>Become a Volunteer</h3>
+          <p>Join us to make a difference. Whether it's teaching, organizing, or spreading kindness, your time can help build stronger communities.</p>
+          <button onclick="showJoinForm()" class="cta-btn">Become Volunteer</button>
+        </div>
+
+        <div class="card">
+          <h3>Give Scholarship</h3>
+          <p>Our scholarship program supports bright students facing financial challenges. Help us nurture dreams and build a better future—one student at a time.</p>
+          <button onclick="openForm()" class="cta-btn">Scholarship</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us Popup Form -->
+  <div id="joinFormContainer" class="form-popup">
+    <div class="form-box">
+      <span class="close-btn" onclick="closeJoinForm()">&times;</span>
+      <h2 class="form-title">Become a Volunteer</h2>
+      <p class="form-subtitle">Join us in creating positive change in the community.</p>
+      
+      <form class="volunteer-form">
+        <div class="form-group">
+          <input type="text" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" placeholder="Phone Number" required>
+        </div>
+        <div class="form-group">
+          <select required>
+            <option value="" disabled selected>Area of Interest</option>
+            <option value="education">Education</option>
+            <option value="fundraising">Fundraising</option>
+            <option value="events">Event Management</option>
+            <option value="awareness">Awareness Campaigns</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Why do you want to volunteer?" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <section id="volunteer" class="volunteer-section">
+    <h2 class="sectiontitle">Become a <span>Volunteer</span></h2>
+    <p class="volunteer-text">
+      Join hands with us to make a lasting impact. Whether you can spare a few hours or dedicate regular time, your contribution matters. Let’s bring positive change together.
+    </p>
+
+    <div class="volunteer-container">
+      <div class="volunteer-card">
+        <h3>Why Volunteer?</h3>
+        <p>Volunteering helps communities grow while enriching your own skills and experiences. Be the change-maker today.</p>
+      </div>
+
+      <div class="volunteer-card">
+        <h3>What You Can Do</h3>
+        <p>Help with teaching, event organization, food distribution, fundraising, or awareness drives—based on your interests.</p>
+      </div>
+
+      <div class="volunteer-card">
+        <h3>Get Started</h3>
+        <p>Fill out our volunteer form and we’ll connect you to the right opportunity. Every effort counts!</p>
+        <button onclick="showJoinForm()" class="cta-btn">Join Us</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>NGO</h3>
+        <p>We strive to bring positive change through education, healthcare, and community support.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#Aboutus">About Us</a></li>
+          <li><a href="#volunteer">Volunteer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Email: info@ngo.org</p>
+        <p>Phone: +91-1234567891</p>
+        <p>Location: Mumbai, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 NGO. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
